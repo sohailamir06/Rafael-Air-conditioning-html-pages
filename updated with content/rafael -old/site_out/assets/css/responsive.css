@@ -1,0 +1,56 @@
+/* ============================================================
+   RAFAEL AIR CONDITIONING — Responsive Rules
+   All breakpoints and adaptive layout live here, separate from
+   base/component styles in style.css.
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important;}
+}
+
+@media (max-width:760px){ .topbar-social{display:none;} }
+@media (max-width:480px){ .btn-topbar{padding:6px 12px;font-size:10.5px;} }
+
+@media(max-width:1080px){
+  .main-nav{position:fixed;top:0;right:-100%;height:100vh;width:min(360px,88vw);background:var(--navy);
+    flex-direction:column;align-items:flex-start;padding:90px 22px 30px;overflow-y:auto;
+    transition:right .35s ease;box-shadow:-20px 0 50px rgba(0,0,0,.3);}
+  .main-nav.open{right:0;}
+  .main-nav > ul{flex-direction:column;align-items:stretch;width:100%;gap:0;}
+  .main-nav > ul > li{width:100%;}
+  .main-nav > ul > li > a{padding:14px 6px;border-bottom:1px solid rgba(255,255,255,.08);border-radius:0;justify-content:space-between;}
+  .dropdown{position:static;box-shadow:none;border:none;background:rgba(255,255,255,.04);
+    max-height:0;overflow:hidden;opacity:1;visibility:visible;transform:none;padding:0 0 0 10px;transition:max-height .3s ease;}
+  .main-nav > ul > li.open .dropdown{max-height:900px;padding:6px 0 10px 10px;}
+  .dropdown li a{color:#dcebf1;}
+  .dropdown li a:hover{background:rgba(255,255,255,.08);color:var(--teal-light);}
+  .dropdown.dropdown-grid{grid-template-columns:1fr;min-width:0;}
+  .nav-toggle{display:flex;}
+}
+
+@media(max-width:980px){ .grid-3,.grid-4{grid-template-columns:repeat(2,1fr);} }
+
+@media(max-width:640px){ .grid-2,.grid-3,.grid-4{grid-template-columns:1fr;} }
+
+@media(max-width:900px){ .split{grid-template-columns:1fr;gap:32px;} }
+
+@media(max-width:600px){ .form-two{grid-template-columns:1fr;} }
+
+@media(max-width:900px){ .footer-grid{grid-template-columns:1fr 1fr;} }
+
+@media(max-width:560px){ .footer-grid{grid-template-columns:1fr;} }
+
+@media(max-width:760px){ .float-call{display:flex;} }
+
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .gauge-wrap{order:-1;}
+  .section{padding:70px 0;}
+  .cta-banner{padding:38px 26px;}
+  .footer-grid{padding-bottom:34px;}
+}
+
+@media(max-width:600px){
+  .hero{padding:70px 0 80px;}
+  .hero-stats{gap:22px;}
+}

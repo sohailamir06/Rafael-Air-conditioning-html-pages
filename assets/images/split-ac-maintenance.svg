@@ -1,0 +1,58 @@
+<svg viewBox="0 0 480 380" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="380" rx="24" fill="#0B2447"/>
+  <rect width="480" height="380" rx="24" fill="url(#wallGrad)"/>
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123B6B"/>
+      <stop offset="1" stop-color="#0B2447"/>
+    </linearGradient>
+  </defs>
+
+  <!-- wall-mounted split unit -->
+  <g>
+    <rect x="120" y="60" width="240" height="66" rx="14" fill="#F3FAFC"/>
+    <rect x="120" y="60" width="240" height="14" rx="7" fill="#0FB4C6"/>
+    <circle cx="340" cy="93" r="4" fill="#FF6A4D"/>
+    <g stroke="#8CA0AF" stroke-width="3" stroke-linecap="round">
+      <line x1="140" y1="108" x2="340" y2="108"/>
+      <line x1="140" y1="116" x2="340" y2="116"/>
+    </g>
+  </g>
+
+  <!-- airflow waves -->
+  <g stroke="#5FE0EE" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M150 140 Q170 160 150 180 Q130 200 150 220"/>
+    <path d="M210 140 Q230 165 210 190 Q190 215 210 240"/>
+    <path d="M270 140 Q290 160 270 180 Q250 200 270 220"/>
+    <path d="M330 140 Q350 165 330 190 Q310 215 330 240"/>
+  </g>
+
+  <!-- maintenance clipboard -->
+  <g transform="translate(60,220)">
+    <rect x="0" y="0" width="110" height="130" rx="10" fill="#F3FAFC"/>
+    <rect x="30" y="-10" width="50" height="20" rx="6" fill="#0FB4C6"/>
+    <g stroke="#123B6B" stroke-width="3" stroke-linecap="round">
+      <line x1="18" y1="35" x2="92" y2="35"/>
+      <line x1="18" y1="55" x2="92" y2="55"/>
+      <line x1="18" y1="75" x2="70" y2="75"/>
+    </g>
+    <g stroke="#0A8B99" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M18 100 l8 8 l16 -16"/>
+      <path d="M50 100 l8 8 l16 -16"/>
+    </g>
+  </g>
+
+  <!-- gauge badge -->
+  <g transform="translate(300,240)">
+    <circle cx="60" cy="60" r="60" fill="#FF6A4D"/>
+    <path d="M30 75 A34 34 0 1 1 90 75" fill="none" stroke="#F3FAFC" stroke-width="6" stroke-linecap="round"/>
+    <line x1="60" y1="75" x2="78" y2="52" stroke="#F3FAFC" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="60" cy="75" r="6" fill="#F3FAFC"/>
+  </g>
+
+  <!-- small plant silhouette -->
+  <g transform="translate(215,290)" opacity="0.9">
+    <rect x="10" y="35" width="30" height="24" rx="4" fill="#0A8B99"/>
+    <path d="M25 35 Q10 15 5 0 Q22 8 25 25 Q28 8 45 0 Q40 15 25 35 Z" fill="#5FE0EE"/>
+  </g>
+</svg>

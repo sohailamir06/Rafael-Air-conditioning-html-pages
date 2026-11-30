@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="250" fill="url(#g3)"/>
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0FB4C6"/>
+      <stop offset="1" stop-color="#0A8B99"/>
+    </linearGradient>
+  </defs>
+  <!-- outdoor unit -->
+  <g transform="translate(60,55)">
+    <rect x="0" y="0" width="150" height="140" rx="12" fill="#FFFFFF"/>
+    <circle cx="75" cy="65" r="42" fill="#0B2447"/>
+    <g stroke="#F3FAFC" stroke-width="4" stroke-linecap="round">
+      <path d="M75 65 L75 32"/>
+      <path d="M75 65 L103 82"/>
+      <path d="M75 65 L47 82"/>
+    </g>
+    <circle cx="75" cy="65" r="6" fill="#FF6A4D"/>
+    <g stroke="#DFEAF0" stroke-width="4" stroke-linecap="round">
+      <line x1="14" y1="118" x2="136" y2="118"/>
+      <line x1="14" y1="128" x2="136" y2="128"/>
+    </g>
+  </g>
+  <!-- price tag -->
+  <g transform="translate(235,120) rotate(-12)">
+    <path d="M0 20 L20 0 L90 0 A16 16 0 0 1 106 16 L106 60 A16 16 0 0 1 90 76 L20 76 Z" fill="#FF6A4D"/>
+    <circle cx="26" cy="20" r="8" fill="#FFFFFF"/>
+    <text x="66" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#FFFFFF">$</text>
+  </g>
+  <text x="140" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#F3FAFC" letter-spacing="2">NEW SYSTEM ESTIMATE</text>
+</svg>
